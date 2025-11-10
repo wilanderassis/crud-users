@@ -1,0 +1,249 @@
+{
+  "users": [
+    {
+      "name": "Wilander Ribeiro de Assis",
+      "email": "wilander.assis@gmail.com",
+      "phone": "61992856640",
+      "role": "admin",
+      "id": 1
+    },
+    {
+      "name": "Soraya dos Santos Serpa de Assis",
+      "email": "sorayaserpa03@gmail.com",
+      "phone": "61994104322",
+      "role": "admin",
+      "id": 2
+    },
+    {
+      "name": "Kalel Serpa de Assis",
+      "email": "kalel@gmail.com",
+      "phone": "6199285555",
+      "role": "user",
+      "id": 3
+    },
+    {
+      "name": "Maria Alice Serpa de Assis",
+      "email": "mariaalice@gmail.com",
+      "phone": "61998754421",
+      "role": "user",
+      "id": 4
+    },
+    {
+      "name": "Cecília Serpa de Assis",
+      "email": "cecilia@gmail.com",
+      "phone": "61998547768",
+      "role": "admin",
+      "id": 5
+    },
+    {
+      "id": 6,
+      "name": "João Silva",
+      "email": "joao.silva@gmail.com",
+      "phone": "61990000001",
+      "role": "user"
+    },
+    {
+      "id": 7,
+      "name": "Ana Paula Costa",
+      "email": "ana.costa@gmail.com",
+      "phone": "61990000002",
+      "role": "user"
+    },
+    {
+      "id": 8,
+      "name": "Bruno Santos",
+      "email": "bruno.santos@gmail.com",
+      "phone": "61990000003",
+      "role": "user"
+    },
+    {
+      "id": 9,
+      "name": "Camila Duarte",
+      "email": "camila.duarte@gmail.com",
+      "phone": "61990000004",
+      "role": "user"
+    },
+    {
+      "id": 10,
+      "name": "Diego Martins",
+      "email": "diego.martins@gmail.com",
+      "phone": "61990000005",
+      "role": "admin"
+    },
+    {
+      "id": 11,
+      "name": "Eduardo Lima",
+      "email": "eduardo.lima@gmail.com",
+      "phone": "61990000006",
+      "role": "user"
+    },
+    {
+      "id": 12,
+      "name": "Fernanda Souza",
+      "email": "fernanda.souza@gmail.com",
+      "phone": "61990000007",
+      "role": "user"
+    },
+    {
+      "id": 13,
+      "name": "Gabriel Araújo",
+      "email": "gabriel.araujo@gmail.com",
+      "phone": "61990000008",
+      "role": "user"
+    },
+    {
+      "id": 14,
+      "name": "Helena Rocha",
+      "email": "helena.rocha@gmail.com",
+      "phone": "61990000009",
+      "role": "user"
+    },
+    {
+      "id": 15,
+      "name": "Igor Fernandes",
+      "email": "igor.fernandes@gmail.com",
+      "phone": "61990000010",
+      "role": "admin"
+    },
+    {
+      "id": 16,
+      "name": "Juliana Carvalho",
+      "email": "juliana.carvalho@gmail.com",
+      "phone": "61990000011",
+      "role": "user"
+    },
+    {
+      "id": 17,
+      "name": "Kaique Andrade",
+      "email": "kaique.andrade@gmail.com",
+      "phone": "61990000012",
+      "role": "user"
+    },
+    {
+      "id": 18,
+      "name": "Larissa Almeida",
+      "email": "larissa.almeida@gmail.com",
+      "phone": "61990000013",
+      "role": "user"
+    },
+    {
+      "id": 19,
+      "name": "Marcos Vinicius",
+      "email": "marcos.vinicius@gmail.com",
+      "phone": "61990000014",
+      "role": "admin"
+    },
+    {
+      "id": 20,
+      "name": "Nathalia Freitas",
+      "email": "nathalia.freitas@gmail.com",
+      "phone": "61990000015",
+      "role": "user"
+    },
+    {
+      "id": 21,
+      "name": "Otávio Ribeiro",
+      "email": "otavio.ribeiro@gmail.com",
+      "phone": "61990000016",
+      "role": "user"
+    },
+    {
+      "id": 22,
+      "name": "Patrícia Nunes",
+      "email": "patricia.nunes@gmail.com",
+      "phone": "61990000017",
+      "role": "user"
+    },
+    {
+      "id": 23,
+      "name": "Rafael Campos",
+      "email": "rafael.campos@gmail.com",
+      "phone": "61990000018",
+      "role": "user"
+    },
+    {
+      "id": 24,
+      "name": "Sabrina Monteiro",
+      "email": "sabrina.monteiro@gmail.com",
+      "phone": "61990000019",
+      "role": "user"
+    },
+    {
+      "id": 25,
+      "name": "Thiago Pereira",
+      "email": "thiago.pereira@gmail.com",
+      "phone": "61990000020",
+      "role": "admin"
+    },
+    {
+      "id": 26,
+      "name": "Ursula Martins",
+      "email": "ursula.m@gmail.com",
+      "phone": "61990000021",
+      "role": "user"
+    },
+    {
+      "id": 27,
+      "name": "Victor Hugo",
+      "email": "victor.hugo@gmail.com",
+      "phone": "61990000022",
+      "role": "user"
+    },
+    {
+      "id": 28,
+      "name": "Wesley Rocha",
+      "email": "wesley.rocha@gmail.com",
+      "phone": "61990000023",
+      "role": "user"
+    },
+    {
+      "id": 29,
+      "name": "Ximena Torres",
+      "email": "ximena.torres@gmail.com",
+      "phone": "61990000024",
+      "role": "user"
+    },
+    {
+      "id": 30,
+      "name": "Yago Santana",
+      "email": "yago.santana@gmail.com",
+      "phone": "61990000025",
+      "role": "admin"
+    },
+    {
+      "id": 31,
+      "name": "Zara Fonseca",
+      "email": "zara.fonseca@gmail.com",
+      "phone": "61990000026",
+      "role": "user"
+    },
+    {
+      "id": 32,
+      "name": "Amanda Prado",
+      "email": "amanda.prado@gmail.com",
+      "phone": "61990000027",
+      "role": "user"
+    },
+    {
+      "id": 33,
+      "name": "Bernardo Morais",
+      "email": "bernardo.morais@gmail.com",
+      "phone": "61990000028",
+      "role": "user"
+    },
+    {
+      "id": 34,
+      "name": "Clara Dias",
+      "email": "clara.dias@gmail.com",
+      "phone": "61990000029",
+      "role": "user"
+    },
+    {
+      "id": 35,
+      "name": "Daniela Fernandes",
+      "email": "daniela.fernandes@gmail.com",
+      "phone": "61990000030",
+      "role": "admin"
+    }
+  ]
+}

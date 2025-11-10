@@ -1,0 +1,82 @@
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+  min-height: 85vh;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.form-card {
+  width: 720px;
+  padding: 26px 36px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+  background: #fff;
+}
+
+.title {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 28px;
+  font-size: 1.5rem;
+  color: #2a2a2a;
+  letter-spacing: 0.3px;
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+/* INPUTS E SELECT HOVER/FOCUS */
+mat-form-field.mat-focused .mat-mdc-form-field-outline {
+  color: #3f51b5 !important;
+}
+
+mat-form-field:hover {
+  transform: translateY(-1px);
+  transition: 0.2s;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.actions button {
+  flex: 1;
+  height: 44px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.2s;
+}
+
+.actions button:hover:not([disabled]) {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+
+button mat-icon {
+  margin-right: 6px;
+  font-size: 20px;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .form-card {
+    width: 100%;
+    padding: 22px 26px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}

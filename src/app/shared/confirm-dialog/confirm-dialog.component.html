@@ -1,0 +1,19 @@
+<div class="dialog-wrapper">
+  <div class="dialog-icon">
+    <mat-icon>delete_forever</mat-icon>
+  </div>
+
+  <h2 class="dialog-title">Confirmar exclusão</h2>
+
+  <p class="dialog-message">{{ data.message }}</p>
+
+  <div class="dialog-actions">
+    <button mat-stroked-button class="btn-cancel" (click)="close(false)">
+      Cancelar
+    </button>
+
+    <button mat-flat-button color="warn" class="btn-delete" (click)="close(true)">
+      <mat-icon>delete</mat-icon> Excluir
+    </button>
+  </div>
+</div>

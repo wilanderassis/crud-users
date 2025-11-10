@@ -1,0 +1,64 @@
+<div class="detail-container">
+
+  <mat-card class="detail-card mat-elevation-z3">
+
+    <div class="header">
+      <h2>Detalhes do Usuário</h2>
+      <button mat-icon-button color="primary" (click)="edit()">
+        <mat-icon>edit</mat-icon>
+      </button>
+    </div>
+
+    <div *ngIf="user" class="content">
+
+      <div class="item">
+        <mat-icon>badge</mat-icon>
+        <div>
+          <strong>ID:</strong>
+          <span>{{ user.id }}</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <mat-icon>person</mat-icon>
+        <div>
+          <strong>Nome:</strong>
+          <span>{{ user.name }}</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <mat-icon>email</mat-icon>
+        <div>
+          <strong>Email:</strong>
+          <span>{{ user.email }}</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <mat-icon>phone</mat-icon>
+        <div>
+          <strong>Telefone:</strong>
+          <span>{{ user.phone }}</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <mat-icon>admin_panel_settings</mat-icon>
+        <div>
+          <strong>Role:</strong>
+          <span>{{ user.role }}</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="actions">
+      <button mat-stroked-button color="primary" (click)="back()">
+        <mat-icon>arrow_back</mat-icon> Voltar
+      </button>
+    </div>
+
+  </mat-card>
+
+</div>

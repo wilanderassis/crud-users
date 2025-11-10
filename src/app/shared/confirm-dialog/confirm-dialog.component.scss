@@ -1,0 +1,54 @@
+.dialog-wrapper {
+  text-align: center;
+  padding: 8px 10px 20px;
+}
+
+.dialog-icon {
+  width: 64px;
+  height: 64px;
+  background: #fdecee;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 12px;
+
+  mat-icon {
+    color: #e53935;
+    font-size: 32px;
+    width: 32px;
+    height: 32px;
+  }
+}
+
+.dialog-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  color: #222;
+}
+
+.dialog-message {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-cancel {
+  border-radius: 6px;
+  padding: 0 20px;
+}
+
+.btn-delete {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 6px;
+  padding: 0 18px;
+}

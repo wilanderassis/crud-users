@@ -1,59 +1,146 @@
-# CrudUsers
+# CRUD de Usuários — Angular 19 + JSON Server
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.19.
+> Aplicação CRUD de usuários desenvolvida para avaliação técnica Front-End, construída com **Angular 19 (Standalone Components)** e **JSON Server como API mock**.
 
-## Development server
+---
 
-To start a local development server, run:
+## Funcionalidades
 
-```bash
-ng serve
+✔ Listagem de usuários com paginação e busca por nome
+✔ Criar, editar, visualizar e excluir usuários  
+✔ Validação de formulários (Reactive Forms)  
+✔ Modal de confirmação antes de excluir (Angular Material Dialog)  
+✔ Layout estilizado com **Angular Material**  
+✔ ID numérico gerado automaticamente pelo JSON Server  
+
+---
+
+## Tecnologias utilizadas
+
+| Tecnologia        | Versão  |
+|------------------|--------|
+| Angular          | 19     |
+| Angular Material | 19     |
+| JSON Server      | 0.17.4 |
+| RxJS             | 7      |
+| Node             | 18+    |
+
+---
+
+## Como executar o projeto
+
+```sh
+npm install
+npm run dev
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Após executar, acesse:
 
-## Code scaffolding
+| Serviço    | URL |
+|-----------|-----|
+| Front-end | http://localhost:4200 |
+| API Mock  | http://localhost:3000/users |
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+---
 
-```bash
-ng generate component component-name
+## Scripts disponíveis
+
+| Script | Função |
+|--------|--------|
+| `npm run start` | Inicia apenas o Angular |
+| `npm run start:api` | Inicia apenas o JSON Server |
+| `npm run dev` | Inicia Angular + API mock |
+
+---
+
+## Estrutura do usuário (`db.json`)
+
+```json
+{
+  "id": 1,
+  "name": "João da Silva",
+  "email": "joao@email.com",
+  "phone": "61999998888",
+  "role": "admin"
+}
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+> O campo `id` é **numérico e criado automaticamente** pelo JSON Server.
 
-```bash
-ng generate --help
+---
+
+## Configuração da API
+
+`src/environment/environment.ts`
+
+```ts
+export const environment = {
+  apiUrl: 'http://localhost:3000'
+};
 ```
 
-## Building
+---
 
-To build the project run:
+## Boas práticas aplicadas
 
-```bash
-ng build
+✔ Standalone Components (sem NgModules)  
+✔ Services com tipagem e RxJS  
+✔ Busca otimizada com `debounceTime`  
+✔ Paginação via `_page` e `_limit`  
+✔ Componentização e reutilização  
+✔ Tratamento básico de erros no service  
+✔ Layout profissional com Angular Material  
+✔ Código limpo e escalável  
+
+---
+
+## Estrutura do projeto
+
+```
+src/
+ ├── app/
+ │   ├── core/
+ │   │   ├── interfaces/
+ │   │   └── services/
+ │   ├── features/users/
+ │   │   ├── user-list
+ │   │   ├── user-form
+ │   │   └── user-detail
+ │   ├── shared/
+ │   │   └── confirm-dialog
+ │   └── environment/
+ ├── server/
+ │   └── db.json
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## Rotas da aplicação
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+| Rota | Tela |
+|------|------|
+| `/users` | Listagem de usuários |
+| `/users/create` | Criar usuário |
+| `/users/edit/:id` | Editar usuário |
+| `/users/detail/:id` | Visualizar usuário |
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
+## Endpoints do JSON Server
 
-For end-to-end (e2e) testing, run:
+| Ação | Endpoint |
+|------|----------|
+| Listar todos | `GET /users` |
+| Paginar | `GET /users?_page=1&_limit=5` |
+| Buscar por nome | `GET /users?name_like=joao` |
+| Obter um | `GET /users/1` |
+| Criar | `POST /users` |
+| Editar | `PUT /users/1` |
+| Remover | `DELETE /users/1` |
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Autor
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+**Wilander Assis** 
+Desenvolvedor Front-End | Angular
