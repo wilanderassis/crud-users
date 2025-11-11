@@ -24,31 +24,31 @@ export class UserDetailComponent implements OnInit {
   user?: User;
 
   constructor(
-    private readonly route: ActivatedRoute,
-    private readonly router: Router,
-    private readonly service: UsersService,
-    private readonly snack: MatSnackBar
+    private readonly _route: ActivatedRoute,
+    private readonly _router: Router,
+    private readonly _service: UsersService,
+    private readonly _snack: MatSnackBar
   ) { }
 
   ngOnInit(): void {
-    const id = Number(this.route.snapshot.paramMap.get('id'));
+    const id = Number(this._route.snapshot.paramMap.get('id'));
 
-    this.service.getById(id).subscribe({
+    this._service.getById(id).subscribe({
       next: (data) => this.user = data,
       error: () => {
-        this.snack.open('Erro ao carregar usuário', 'Fechar', { duration: 3000 });
-        this.router.navigate(['/users']);
+        this._snack.open('Erro ao carregar usuário', 'Fechar', { duration: 3000 });
+        this._router.navigate(['/users']);
       }
     });
   }
 
   back(): void {
-    this.router.navigate(['/users']);
+    this._router.navigate(['/users']);
   }
 
   edit(): void {
     if (this.user?.id) {
-      this.router.navigate(['/users/edit', this.user.id]);
+      this._router.navigate(['/users/edit', this.user.id]);
     }
   }
 }

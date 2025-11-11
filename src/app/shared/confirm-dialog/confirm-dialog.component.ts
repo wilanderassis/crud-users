@@ -13,11 +13,11 @@ import { CommonModule } from '@angular/common';
 })
 export class ConfirmDialogComponent {
   constructor(
-    private dialogRef: MatDialogRef<ConfirmDialogComponent>,
+    private readonly _dialogRef: MatDialogRef<ConfirmDialogComponent>,
     @Inject(MAT_DIALOG_DATA) public data: { message: string }
   ) {}
 
   close(result: boolean): void {
-    this.dialogRef.close(result);
+    this._dialogRef.close(result);
   }
 }

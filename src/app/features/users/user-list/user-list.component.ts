@@ -51,8 +51,8 @@ export class UserListComponent implements OnInit, OnDestroy {
 
   constructor(
     private readonly _userService: UsersService,
-    private readonly snack: MatSnackBar,
-    private readonly dialog: MatDialog
+    private readonly _snack: MatSnackBar,
+    private readonly _dialog: MatDialog
   ) { }
 
   ngOnInit(): void {
@@ -89,7 +89,7 @@ export class UserListComponent implements OnInit, OnDestroy {
           this.total = response.total;
         },
         error: () => {
-          this.snack.open('Erro ao carregar usuários', 'Fechar', { duration: 3000 });
+          this._snack.open('Erro ao carregar usuários', 'Fechar', { duration: 3000 });
         }
       });
   }
@@ -110,7 +110,7 @@ export class UserListComponent implements OnInit, OnDestroy {
   }
 
   deleteUser(id: number): void {
-    const dialogRef = this.dialog.open(ConfirmDialogComponent, {
+    const dialogRef = this._dialog.open(ConfirmDialogComponent, {
       width: '360px',
       disableClose: true,
       enterAnimationDuration: '250ms',
@@ -128,12 +128,12 @@ export class UserListComponent implements OnInit, OnDestroy {
           .pipe(takeUntil(this.destroy$))
           .subscribe({
             next: () => {
-              this.snack.open('Usuário excluído com sucesso', 'Fechar', { duration: 2000 });
+              this._snack.open('Usuário excluído com sucesso', 'Fechar', { duration: 2000 });
               if (this.users.length === 1 && this.page > 1) this.page--;
               this.loadUsers();
             },
             error: () => {
-              this.snack.open('Erro ao excluir usuário', 'Fechar', { duration: 3000 });
+              this._snack.open('Erro ao excluir usuário', 'Fechar', { duration: 3000 });
             }
           });
       });

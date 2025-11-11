@@ -43,13 +43,13 @@ export class UserFormComponent implements OnInit, OnDestroy {
   constructor(
     private readonly _fb: FormBuilder,
     private readonly _userService: UsersService,
-    private readonly route: ActivatedRoute,
-    private readonly router: Router,
-    private readonly snack: MatSnackBar
+    private readonly _route: ActivatedRoute,
+    private readonly _router: Router,
+    private readonly _snack: MatSnackBar
   ) { }
 
   ngOnInit(): void {
-    const param = this.route.snapshot.paramMap.get('id');
+    const param = this._route.snapshot.paramMap.get('id');
     this.id = param ? +param : undefined;
 
     this.form = this._fb.group({
@@ -65,7 +65,7 @@ export class UserFormComponent implements OnInit, OnDestroy {
         .pipe(takeUntil(this.destroy$))
         .subscribe({
           next: (user) => this.form.patchValue(user),
-          error: () => this.snack.open('Erro ao carregar usuário', 'Fechar', { duration: 3000 })
+          error: () => this._snack.open('Erro ao carregar usuário', 'Fechar', { duration: 3000 })
         });
     }
   }
@@ -84,15 +84,15 @@ export class UserFormComponent implements OnInit, OnDestroy {
       .pipe(takeUntil(this.destroy$))
       .subscribe({
         next: () => {
-          this.snack.open(
+          this._snack.open(
             this.id ? 'Usuário atualizado!' : 'Usuário criado!',
             'Fechar',
             { duration: 2000 }
           );
-          this.router.navigate(['/users']);
+          this._router.navigate(['/users']);
         },
         error: () => {
-          this.snack.open('Erro ao salvar', 'Fechar', { duration: 2000 });
+          this._snack.open('Erro ao salvar', 'Fechar', { duration: 2000 });
           this.form.enable();
         }
       });
@@ -100,7 +100,7 @@ export class UserFormComponent implements OnInit, OnDestroy {
 
   cancel(): void {
     this.form.reset();
-    this.router.navigate(['/users']);
+    this._router.navigate(['/users']);
   }
 
   ngOnDestroy(): void {
