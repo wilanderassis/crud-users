@@ -105,10 +105,6 @@ export class UserListComponent implements OnInit, OnDestroy {
     this.loadUsers();
   }
 
-  trackById(_: number, user: User) {
-    return user.id;
-  }
-
   deleteUser(id: number): void {
     const dialogRef = this._dialog.open(ConfirmDialogComponent, {
       width: '360px',
